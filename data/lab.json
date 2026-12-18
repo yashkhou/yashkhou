@@ -2,10 +2,6 @@
  "activity": {
   "days": [
    [
-    "2026-10-23",
-    0
-   ],
-   [
     "2026-10-24",
     0
    ],
@@ -224,6 +220,10 @@
    [
     "2026-12-17",
     0
+   ],
+   [
+    "2026-12-18",
+    0
    ]
   ],
   "year_total": 300
@@ -235,13 +235,13 @@
   "subject": "Hand check: Josh confirmed all 60 sampled labels; judge agreed 60/60"
  },
  "npm": {
-  "end": "2026-12-15",
+  "end": "2026-12-16",
   "packages": {
-   "yashkhou-action-guard": 26,
-   "yashkhou-artifact-verify": 25,
-   "yashkhou-repo-verify": 22
+   "yashkhou-action-guard": 28,
+   "yashkhou-artifact-verify": 27,
+   "yashkhou-repo-verify": 24
   },
-  "start": "2026-11-16"
+  "start": "2026-11-17"
  },
  "prs": {
   "own": 15,
@@ -272,5 +272,5 @@
    "name": "openretention"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
